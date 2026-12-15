@@ -3,260 +3,408 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clínica OdontoVida | Odontologia Especializada</title>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Clínica OdontoVida | Odontologia Digital & Humanizada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- BARRA SUPERIOR DE INFORMAÇÃO RÁPIDA -->
+  <!-- BARRA SUPERIOR -->
   <div class="top-bar">
     <div class="container top-bar-content">
-      <span>📍 Av. Paulista, 1000 - Sala 42, São Paulo/SP</span>
-      <span>🕒 Seg a Sex: 08h às 19h | Urgências: (11) 99999-9999</span>
+      <span>📍 Av. Paulista, 1000 — Sala 42, Bela Vista, São Paulo/SP</span>
+      <span class="top-bar-hours">🕒 Seg a Sex: 08h às 19h • Sáb: 08h às 13h • <strong>Plantão Urgência</strong></span>
     </div>
   </div>
 
   <!-- CABEÇALHO -->
   <header class="header">
     <div class="container nav-container">
-      <a href="#" class="logo">Odonto<span>Vida</span></a>
+      <a href="#" class="logo">
+        <span class="logo-icon">✚</span> Odonto<span>Vida</span>
+      </a>
       
       <nav class="menu" id="nav-menu">
         <a href="#inicio">Início</a>
         <a href="#avaliacao">Autoavaliação</a>
         <a href="#tratamentos">Tratamentos</a>
-        <a href="#sobre">O Dentista</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#sobre">Especialista</a>
         <a href="#faq">Dúvidas</a>
         <a href="#contato">Localização</a>
       </nav>
 
       <div class="header-actions">
-        <button class="btn-primary open-modal-btn" data-tratamento="Avaliação Geral">Agendar Consulta</button>
+        <button class="btn-primary open-modal-btn" data-tratamento="Avaliação Geral">
+          <span class="hide-mobile">Agendar Consulta</span>
+          <span class="show-mobile">Agendar</span>
+        </button>
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- SEÇÃO PRINCIPAL (HERO) -->
+  <!-- HERO SECTION -->
   <section id="inicio" class="hero">
     <div class="container hero-container">
-      <div class="hero-text">
-        <span class="badge">★ 4.9 no Google • +1.200 sorrisos transformados</span>
-        <h1>Odontologia moderna, sem dor e feita para você sorrir sem medo.</h1>
-        <p>Tecnologia de ponta, atendimento pontual e planejamento digital personalizado para cuidar da sua saúde bucal com total tranquilidade.</p>
-        <div class="hero-buttons">
-          <button class="btn-primary btn-lg open-modal-btn" data-tratamento="Primeira Avaliação">Agendar Minha Avaliação</button>
-          <a href="#avaliacao" class="btn-secondary btn-lg">Qual tratamento eu preciso?</a>
+      <div class="hero-text reveal">
+        <div class="rating-pill">
+          <span class="stars">★★★★★</span>
+          <span><strong>4.9</strong> no Google • +1.400 sorrisos transformados</span>
         </div>
-        <div class="hero-trust">
-          <span>✔ Anestesia sem dor</span>
-          <span>✔ Parcelamento facilitado</span>
-          <span>✔ Atendimento humanizado</span>
+        <h1>Odontologia digital, <span>sem dor</span> e feita para você sorrir com segurança.</h1>
+        <p>Planejamento 3D, anestesia computadorizada e atendimento humanizado para cuidar da sua saúde bucal sem medo ou desconforto.</p>
+        
+        <div class="hero-buttons">
+          <button class="btn-primary btn-lg open-modal-btn" data-tratamento="Primeira Avaliação Digital">Agendar Minha Avaliação →</button>
+          <a href="#avaliacao" class="btn-secondary btn-lg">Qual tratamento preciso?</a>
+        </div>
+
+        <div class="hero-trust-grid">
+          <div class="trust-item"><span>🛡️</span> Anestesia Indolor</div>
+          <div class="trust-item"><span>💳</span> Até 12x sem juros</div>
+          <div class="trust-item"><span>🔬</span> Escaneamento 3D</div>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Consultório odontológico moderno">
+
+      <div class="hero-image reveal">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85" alt="Consultório odontológico moderno OdontoVida">
+        <div class="hero-floating-badge">
+          <div class="badge-dot"></div>
+          <div>
+            <strong>Atendimento no Mesmo Dia</strong>
+            <span>Horários reservados para dor e urgência</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- FERRAMENTA INTERATIVA: TRIAGEM / AUTOAVALIAÇÃO -->
+  <!-- PILARES DE CONFIANÇA -->
+  <div class="pillars-bar">
+    <div class="container pillars-grid">
+      <div class="pillar">
+        <strong>Câmera Intraoral HD</strong>
+        <span>Você acompanha todo o diagnóstico na tela em tempo real.</span>
+      </div>
+      <div class="pillar">
+        <strong>Biossegurança Rigorosa</strong>
+        <span>Esterilização hospitalar com controle biológico certificado.</span>
+      </div>
+      <div class="pillar">
+        <strong>Conforto Sensorial</strong>
+        <span>Ambiente climatizado, aromaterapia e pausas combinadas.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRIAGEM INTERATIVA -->
   <section id="avaliacao" class="section bg-accent">
     <div class="container">
-      <div class="quiz-box">
+      <div class="quiz-box reveal">
         <div class="quiz-header">
-          <span class="badge">Triagem Online Gratuita</span>
+          <span class="badge">Triagem Inteligente</span>
           <h2>Não sabe qual tratamento agendar?</h2>
-          <p>Selecione o que mais incomoda você hoje e veja a recomendação do especialista:</p>
+          <p>Toque no que mais descreve o seu momento atual para ver a recomendação clínica:</p>
         </div>
 
         <div class="quiz-options">
-          <button class="quiz-option" data-result="clareamento">Dentes amarelados ou manchados</button>
-          <button class="quiz-option" data-result="dor">Dor de dente, sensibilidade ou cárie</button>
-          <button class="quiz-option" data-result="implante">Falta de um ou mais dentes</button>
-          <button class="quiz-option" data-result="aparelho">Dentes tortos ou desalinhados</button>
-          <button class="quiz-option" data-result="limpeza">Apenas revisão e limpeza de rotina</button>
+          <button class="quiz-option" data-result="clareamento">✨ Dentes amarelados ou manchados</button>
+          <button class="quiz-option" data-result="dor">⚡ Dor de dente, sensibilidade ou cárie</button>
+          <button class="quiz-option" data-result="implante">🦷 Falta de um ou mais dentes</button>
+          <button class="quiz-option" data-result="aparelho">😁 Dentes tortos ou desalinhados</button>
+          <button class="quiz-option" data-result="lentes">💎 Melhorar formato e estética do sorriso</button>
+          <button class="quiz-option" data-result="limpeza">🩺 Apenas limpeza e check-up de rotina</button>
         </div>
 
-        <!-- Resultado Dinâmico (Aparece ao clicar) -->
         <div id="quiz-result" class="quiz-result hidden">
+          <div class="result-meta">
+            <span class="result-badge" id="result-tag">Recomendação Clínica</span>
+            <span class="result-time" id="result-duration">⏱ Consulta: 45 min</span>
+          </div>
           <h3 id="result-title"></h3>
           <p id="result-desc"></p>
-          <button id="result-cta" class="btn-primary open-modal-btn" data-tratamento="">Agendar esse tratamento agora</button>
+          <button id="result-cta" class="btn-primary open-modal-btn" data-tratamento="">Agendar este tratamento →</button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TRATAMENTOS -->
+  <!-- TRATAMENTOS COM FILTRO E BUSCA -->
   <section id="tratamentos" class="section">
     <div class="container">
-      <div class="section-title">
-        <h2>Especialidades e Tratamentos</h2>
-        <p>Clique em qualquer tratamento para agendar diretamente com nossa equipe</p>
+      <div class="section-title reveal">
+        <span class="badge">Especialidades</span>
+        <h2>Tratamentos Completos em um Só Lugar</h2>
+        <p>Filtre por especialidade ou toque no procedimento para reservar seu horário</p>
       </div>
 
-      <div class="cards-grid">
-        <div class="card">
-          <div class="card-icon">🦷</div>
-          <h3>Profilaxia e Check-up Digital</h3>
-          <p>Limpeza profunda com ultrassom e câmera intraoral para você ver na tela como está sua saúde bucal.</p>
+      <div class="filter-bar reveal">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-cat="todos">Todos</button>
+          <button class="filter-pill" data-cat="estetica">Estética & Sorriso</button>
+          <button class="filter-pill" data-cat="reabilitacao">Implantes & Ortodontia</button>
+          <button class="filter-pill" data-cat="prevencao">Prevenção & Urgência</button>
+        </div>
+        <div class="search-wrapper">
+          <input type="text" id="treatment-search" placeholder="Buscar tratamento (ex: implante, lente, dor)...">
+        </div>
+      </div>
+
+      <div class="cards-grid" id="treatments-grid">
+        <div class="card reveal" data-cat="prevencao">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">🦷</div>
+              <span class="card-tag">Prevenção</span>
+            </div>
+            <h3>Profilaxia e Check-up Digital</h3>
+            <p>Limpeza profunda com ultrassom indolor, jato de bicarbonato e câmera intraoral de alta definição.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Limpeza e Check-up">Agendar check-up →</button>
         </div>
 
-        <div class="card">
-          <div class="card-icon">✨</div>
-          <h3>Clareamento a Laser e Caseiro</h3>
-          <p>Protocolos combinados que deixam seu sorriso até 4 tons mais branco sem causar choque ou sensibilidade.</p>
+        <div class="card reveal" data-cat="estetica">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">✨</div>
+              <span class="card-tag">Estética</span>
+            </div>
+            <h3>Clareamento a Laser e Caseiro</h3>
+            <p>Protocolos dessensibilizantes que deixam seu sorriso até 4 tons mais branco sem choques ou desconforto.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Clareamento Dental">Quero saber mais →</button>
         </div>
 
-        <div class="card">
-          <div class="card-icon">🔩</div>
-          <h3>Implantes Dentários Guiados</h3>
-          <p>Cirurgia sem cortes extensos e com recuperação rápida para devolver sua mastigação e autoestima.</p>
+        <div class="card reveal" data-cat="reabilitacao">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">🔩</div>
+              <span class="card-tag">Reabilitação</span>
+            </div>
+            <h3>Implantes Dentários Guiados</h3>
+            <p>Planejamento computadorizado 3D para cirurgia minimamente invasiva, sem cortes extensos e rápida recuperação.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Implantes Dentários">Agendar avaliação →</button>
         </div>
 
-        <div class="card">
-          <div class="card-icon">😁</div>
-          <h3>Alinhadores Invisíveis</h3>
-          <p>Alinhe seus dentes sem bráquetes metálicos, com conforto e previsão exata do resultado em 3D.</p>
+        <div class="card reveal" data-cat="reabilitacao">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">😁</div>
+              <span class="card-tag">Ortodontia</span>
+            </div>
+            <h3>Alinhadores Invisíveis</h3>
+            <p>Alinhe seus dentes sem bráquetes metálicos, com placas transparentes removíveis e previsão digital do resultado.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Alinhadores Invisíveis">Simular sorriso →</button>
         </div>
 
-        <div class="card">
-          <div class="card-icon">💎</div>
-          <h3>Lentes de Contato em Porcelana</h3>
-          <p>Lâminas ultrafinas para corrigir formato, tamanho e espaço entre os dentes com naturalidade.</p>
+        <div class="card reveal" data-cat="estetica">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">💎</div>
+              <span class="card-tag">Estética</span>
+            </div>
+            <h3>Lentes de Contato em Porcelana</h3>
+            <p>Lâminas cerâmicas ultrafinas esculpidas digitalmente para harmonizar cor, formato e proporção com naturalidade.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Lentes de Contato">Agendar avaliação →</button>
         </div>
 
-        <div class="card">
-          <div class="card-icon">🚨</div>
-          <h3>Urgência e Canal em Sessão Única</h3>
-          <p>Alívio imediato da dor com equipamentos rotatórios modernos e anestesia computadorizada.</p>
+        <div class="card reveal" data-cat="prevencao">
+          <div>
+            <div class="card-top">
+              <div class="card-icon">🚨</div>
+              <span class="card-tag">Urgência</span>
+            </div>
+            <h3>Urgência e Canal em Sessão Única</h3>
+            <p>Alívio imediato da dor com anestesia computadorizada e instrumentação rotatória de precisão.</p>
+          </div>
           <button class="card-link open-modal-btn" data-tratamento="Urgência / Dor de Dente">Atendimento rápido →</button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SOBRE O DENTISTA -->
-  <section id="sobre" class="section bg-light">
-    <div class="container about-container">
-      <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Rafael Mendes">
+  <!-- COMPARADOR ANTES E DEPOIS + SIMULADOR DE PARCELAS -->
+  <section id="resultados" class="section bg-light">
+    <div class="container split-showcase reveal">
+      <!-- Lado 1: Slider Antes & Depois -->
+      <div class="compare-wrapper">
+        <span class="badge">Transformação Real</span>
+        <h3>Arraste para comparar o resultado</h3>
+        <p style="margin-bottom:18px; font-size:0.92rem; color:#64748b;">Protocolo combinado de Clareamento + Harmonização Estética realizado em nossa clínica.</p>
+        
+        <div class="ba-container" id="ba-container">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85" alt="Sorriso Depois" class="ba-img">
+          <div class="ba-before" id="ba-before">
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85&sat=-65&bri=-12" alt="Sorriso Antes" class="ba-img">
+          </div>
+          <div class="ba-slider-line" id="ba-line">
+            <div class="ba-handle">⇄</div>
+          </div>
+          <span class="ba-label label-before">Antes</span>
+          <span class="ba-label label-after">Depois</span>
+        </div>
       </div>
-      <div class="about-text">
-        <span class="badge">Responsável Técnico</span>
-        <h2>Dr. Rafael Mendes</h2>
-        <p class="cro"><strong>CRO-SP 123.456</strong> • Especialista em Implantodontia e Estética Orofacial</p>
-        <p>Acredito que ninguém deve deixar de sorrir por medo ou trauma de consultório. Nossa clínica foi projetada para oferecer um ambiente calmo, acolhedor e transparente.</p>
-        <ul class="about-list">
-          <li>✔ Graduado em Odontologia pela USP</li>
-          <li>✔ Pós-graduado em Reabilitação Oral e Lentes Cerâmicas</li>
-          <li>✔ Equipamentos de esterilização hospitalar</li>
-        </ul>
-        <button class="btn-primary open-modal-btn" data-tratamento="Consulta com Dr. Rafael">Marcar Consulta com Dr. Rafael</button>
+
+      <!-- Lado 2: Simulador de Facilidade de Pagamento -->
+      <div class="simulator-card">
+        <span class="badge">Transparência Financeira</span>
+        <h3>Simulador de Parcelamento</h3>
+        <p style="font-size:0.92rem; color:#64748b; margin-bottom:20px;">Veja como cabe no seu bolso investir no seu sorriso em até 12x sem juros:</p>
+
+        <div class="form-group" style="margin-top:0;">
+          <label for="sim-procedure">Selecione uma referência de tratamento:</label>
+          <select id="sim-procedure">
+            <option value="280">Profilaxia + Check-up Digital (R$ 280)</option>
+            <option value="960">Clareamento Dental Combinado (R$ 960)</option>
+            <option value="2880">Implante Dentário Completo (R$ 2.880)</option>
+            <option value="4200">Alinhadores Invisíveis — Tratamento (R$ 4.200)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="sim-installments">Número de parcelas: <strong id="sim-parc-label" style="color:#0284c7;">6x sem juros</strong></label>
+          <input type="range" id="sim-installments" min="1" max="12" value="6" style="padding:0; accent-color:#0284c7;">
+        </div>
+
+        <div class="sim-result-box">
+          <span>Valor estimado da parcela:</span>
+          <strong id="sim-monthly-value">6x de R$ 160,00</strong>
+          <small>Sem juros no cartão • Desconto especial no PIX</small>
+        </div>
+
+        <button class="btn-primary open-modal-btn" data-tratamento="Avaliação e Orçamento" style="width:100%; margin-top:16px;">Agendar Avaliação Personalizada →</button>
       </div>
     </div>
   </section>
 
-  <!-- PERGUNTAS FREQUENTES (FAQ INTERATIVO) -->
-  <section id="faq" class="section">
-    <div class="container faq-container">
+  <!-- SOBRE O DENTISTA (NOME ATUALIZADO) -->
+  <section id="sobre" class="section">
+    <div class="container about-container reveal">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=85" alt="Dr. Henrique Vasconcelos">
+        <div class="cro-card">
+          <strong>CRO-SP 148.920</strong>
+          <span>Responsável Técnico</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="badge">Corpo Clínico</span>
+        <h2>Dr. Henrique Vasconcelos</h2>
+        <p class="cro">Especialista em Implantodontia, Reabilitação Oral e Odontologia Digital</p>
+        <p>Com mais de 12 anos de experiência clínica, o <strong>Dr. Henrique Vasconcelos</strong> lidera a OdontoVida com uma filosofia clara: unir precisão tecnológica a um atendimento calmo, transparente e livre de traumas.</p>
+        <ul class="about-list">
+          <li>✔ Graduado em Odontologia pela Universidade de São Paulo (USP)</li>
+          <li>✔ Especialista em Implantodontia Guiada e Lentes Cerâmicas</li>
+          <li>✔ Membro da Sociedade Brasileira de Odontologia Estética (SBOE)</li>
+          <li>✔ Certificação em Anestesia Computadorizada sem Dor</li>
+        </ul>
+        <button class="btn-primary btn-lg open-modal-btn" data-tratamento="Consulta com Dr. Henrique Vasconcelos">Agendar com Dr. Henrique →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ INTERATIVO -->
+  <section id="faq" class="section bg-light">
+    <div class="container faq-container reveal">
       <div class="section-title">
-        <h2>Dúvidas Frequentes</h2>
-        <p>Respostas rápidas para ajudar você a dar o primeiro passo</p>
+        <span class="badge">Tire suas Dúvidas</span>
+        <h2>Perguntas Frequentes</h2>
+        <p>Tudo o que você precisa saber antes da sua primeira visita</p>
       </div>
 
       <div class="faq-item">
         <button class="faq-question">Vocês atendem convênios odontológicos? <span>+</span></button>
         <div class="faq-answer">
-          <p>Trabalhamos com atendimento particular diferenciado e emitimos toda a documentação e nota fiscal para que você solicite o <strong>reembolso integral ou parcial</strong> junto ao seu plano de saúde/odontológico.</p>
+          <p>Trabalhamos com atendimento particular humanizado, sem a pressa dos convênios tradicionais, e emitimos toda a documentação e nota fiscal para que você solicite o <strong>reembolso</strong> junto ao seu plano.</p>
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-question">Como funciona a primeira consulta de avaliação? <span>+</span></button>
         <div class="faq-answer">
-          <p>Realizamos um exame clínico completo com câmera intraoral de alta definição. Você visualiza cada detalhe na tela junto com o dentista e recebe um plano de tratamento claro, sem surpresas.</p>
+          <p>Realizamos um exame clínico completo com câmera intraoral de alta definição. Você visualiza cada detalhe na tela junto com o Dr. Henrique e recebe um plano de tratamento claro, com valores e prazos definidos.</p>
         </div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-question">Quais são as formas de pagamento? <span>+</span></button>
+        <button class="faq-question">Tenho muito medo de dentista. Como vocês ajudam? <span>+</span></button>
         <div class="faq-answer">
-          <p>Aceitamos PIX, cartões de débito e parcelamento em até 12x no cartão de crédito, além de condições especiais para tratamentos completos.</p>
+          <p>Aplicamos anestésico tópico antes de qualquer procedimento e utilizamos técnicas de anestesia lenta e computadorizada. Além disso, combinamos um sinal de mão para pausar o atendimento a qualquer momento.</p>
         </div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-question">Tenho muito medo de dentista. Como vocês lidam com isso? <span>+</span></button>
+        <button class="faq-question">Vocês atendem emergências no mesmo dia? <span>+</span></button>
         <div class="faq-answer">
-          <p>Utilizamos anestesia tópica antes da aplicação e técnicas de anestesia lenta e indolor. Além disso, combinamos sinais com você para pausar o atendimento a qualquer segundo que desejar.</p>
+          <p>Sim! Reservamos horários diários exclusivos para casos de dor aguda, dente quebrado ou prótese solta. Basta clicar no botão de agendamento e selecionar "Urgência".</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- LOCALIZAÇÃO E CONTATO -->
+  <!-- RODAPÉ -->
   <footer id="contato" class="footer">
     <div class="container footer-container">
       <div class="footer-col">
         <h3>Odonto<span>Vida</span></h3>
-        <p>Odontologia humanizada, ética e tecnológica para toda a família.</p>
-        <p><strong>RT: Dr. Rafael Mendes • CRO-SP 123.456</strong></p>
+        <p>Odontologia moderna, ética e acolhedora para cuidar do seu sorriso em todas as fases da vida.</p>
+        <p style="margin-top:12px;"><strong>RT: Dr. Henrique Vasconcelos • CRO-SP 148.920</strong></p>
       </div>
 
       <div class="footer-col">
         <h4>Endereço e Horários</h4>
         <p id="clinic-address">Av. Paulista, 1000 - Sala 42, Bela Vista - São Paulo/SP</p>
-        <button id="copy-address-btn" class="btn-copy">📋 Copiar Endereço</button>
-        <p style="margin-top: 12px;">🕒 Seg a Sex: 08h às 19h<br>Sábado: 08h às 13h</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
+          <button id="copy-address-btn" class="btn-copy">📋 Copiar Endereço</button>
+          <a href="https://maps.google.com/?q=Av.+Paulista,+1000,+São+Paulo" target="_blank" class="btn-copy" style="text-decoration:none;">🗺️ Abrir no GPS</a>
+        </div>
+        <p style="margin-top: 14px;">🕒 Seg a Sex: 08h às 19h<br>Sábado: 08h às 13h</p>
       </div>
 
       <div class="footer-col">
-        <h4>Como Chegar</h4>
-        <!-- Mapa incorporado funcional -->
+        <h4>Localização</h4>
         <iframe 
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975870299253!2d-46.6564943!3d-23.5646162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000" 
-          width="100%" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy">
+          width="100%" height="160" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy">
         </iframe>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>© 2026 Clínica OdontoVida. Todos os direitos reservados.</p>
+      <p>© 2026 Clínica OdontoVida — Dr. Henrique Vasconcelos. Todos os direitos reservados.</p>
     </div>
   </footer>
 
-  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <!-- BARRA DE AÇÃO FIXA NO CELULAR / FLUTUANTE NO DESKTOP -->
   <button class="whatsapp-float open-modal-btn" data-tratamento="Atendimento Geral">
-    💬 Agendar WhatsApp
+    💬 Agendar pelo WhatsApp
   </button>
 
-  <!-- MODAL DE PRÉ-AGENDAMENTO INTELIGENTE -->
+  <!-- MODAL DE AGENDAMENTO -->
   <div id="booking-modal" class="modal-overlay hidden">
     <div class="modal-box">
-      <button id="close-modal" class="modal-close">✕</button>
-      <span class="badge">Agendamento Rápido</span>
-      <h3>Solicitar Horário</h3>
-      <p>Preencha os dados abaixo para enviarmos sua solicitação direto para nossa recepção no WhatsApp:</p>
+      <button id="close-modal" class="modal-close" aria-label="Fechar">✕</button>
+      <span class="badge">Agendamento Online</span>
+      <h3>Solicitar Consulta</h3>
+      <p>Preencha abaixo e envie sua solicitação direto para nossa recepção no WhatsApp:</p>
 
       <form id="booking-form">
         <div class="form-group">
           <label for="patient-name">Seu Nome Completo *</label>
-          <input type="text" id="patient-name" placeholder="Ex: João da Silva" required>
+          <input type="text" id="patient-name" placeholder="Ex: Mariana Oliveira" required>
         </div>
 
         <div class="form-group">
-          <label for="patient-service">Tratamento Desejado</label>
+          <label for="patient-service">Tratamento / Motivo</label>
           <select id="patient-service">
-            <option value="Primeira Avaliação">Primeira Avaliação / Check-up</option>
-            <option value="Limpeza e Prevenção">Limpeza e Prevenção</option>
+            <option value="Primeira Avaliação Digital">Primeira Avaliação Digital</option>
+            <option value="Limpeza e Check-up">Limpeza e Check-up</option>
             <option value="Clareamento Dental">Clareamento Dental</option>
             <option value="Implantes Dentários">Implantes Dentários</option>
             <option value="Alinhadores Invisíveis">Alinhadores Invisíveis</option>
@@ -265,22 +413,33 @@
           </select>
         </div>
 
-        <div class="form-group">
-          <label for="patient-period">Melhor período para atendimento</label>
-          <select id="patient-period">
-            <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
-            <option value="Tarde (13h às 18h)">Tarde (13h às 18h)</option>
-            <option value="Final do dia (após 18h)">Final do dia (após 18h)</option>
-            <option value="Sábado de manhã">Sábado de manhã</option>
-          </select>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="patient-date">Data Preferida *</label>
+            <input type="date" id="patient-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="patient-period">Melhor Turno</label>
+            <select id="patient-period">
+              <option value="Manhã (08h às 12h)">Manhã (08h–12h)</option>
+              <option value="Tarde (13h às 18h)">Tarde (13h–18h)</option>
+              <option value="Após as 18h">Após as 18h</option>
+              <option value="Sábado Manhã">Sábado Manhã</option>
+            </select>
+          </div>
         </div>
 
-        <button type="submit" class="btn-whatsapp-submit">Continuar para o WhatsApp →</button>
+        <div class="form-group">
+          <label for="patient-notes">Alguma observação? (Opcional)</label>
+          <input type="text" id="patient-notes" placeholder="Ex: Tenho sensibilidade, prefiro horário de almoço...">
+        </div>
+
+        <button type="submit" class="btn-whatsapp-submit">Confirmar no WhatsApp →</button>
       </form>
     </div>
   </div>
 
-  <!-- Conectando o JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>
